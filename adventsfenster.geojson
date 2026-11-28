@@ -5,44 +5,11 @@
         {
             "type": "Feature",
             "properties": {
-                "addr:housenumber": "60",
-                "name": "10",
-                "level": ", im Ärdgschoss",
-                "addr:street": "Wilkerstrasse"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    7.41849794850,
-                    46.93530392120
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "13",
-                "addr:housenumber": "50",
-                "addr:street": "Wilkerstrasse",
-                "level": ", im 2. Stock",
-                "apero": ", mit Apero um 17:00"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    7.41967060616,
-                    46.93491573822
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "level": ", im 1. Stock",
-                "addr:street": "Wilkerstrasse",
-                "apero": ", mit Snacks und Glühwein um ca. 17:30",
                 "addr:housenumber": "64",
-                "name": "18"
+                "apero": ", mit Snacks und Glühwein um ca. 17:30",
+                "name": "18",
+                "addr:street": "Wilkerstrasse",
+                "level": ", im 1. Stock"
             },
             "geometry": {
                 "type": "Point",
@@ -55,9 +22,9 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "12",
-                "level": ", im Ärdgschoss",
                 "addr:housenumber": "70",
+                "level": ", im Ärdgschoss",
+                "name": "12",
                 "addr:street": "Wilkerstrasse"
             },
             "geometry": {
@@ -71,10 +38,26 @@
         {
             "type": "Feature",
             "properties": {
+                "addr:housenumber": "50",
+                "name": "19",
+                "addr:street": "Wilkerstrasse",
+                "level": ", im 2. Stock"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    7.41968214244,
+                    46.93493121545
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "addr:housenumber": "60",
                 "name": "6",
-                "level": ", im 1. Stock",
-                "addr:street": "Wilkerstrasse"
+                "addr:street": "Wilkerstrasse",
+                "level": ", im 1. Stock"
             },
             "geometry": {
                 "type": "Point",
@@ -87,8 +70,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "1",
                 "addr:housenumber": "70",
+                "name": "1",
                 "addr:street": "Wilkerstrasse",
                 "level": ", im 3. Stock"
             },
@@ -103,10 +86,10 @@
         {
             "type": "Feature",
             "properties": {
-                "addr:housenumber": "68",
-                "level": ", im Ärdgschoss",
                 "name": "14",
-                "addr:street": "Wilkerstrasse"
+                "level": ", im Ärdgschoss",
+                "addr:street": "Wilkerstrasse",
+                "addr:housenumber": "68"
             },
             "geometry": {
                 "type": "Point",
@@ -119,8 +102,24 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "4",
+                "addr:housenumber": "60",
+                "level": ", im Ärdgschoss",
+                "addr:street": "Wilkerstrasse",
+                "name": "10"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    7.41849794850,
+                    46.93530392120
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "addr:housenumber": "50",
+                "name": "4",
                 "addr:street": "Wilkerstrasse"
             },
             "geometry": {
@@ -134,16 +133,49 @@
         {
             "type": "Feature",
             "properties": {
-                "addr:housenumber": "56",
-                "name": "20",
+                "level": ", im Ärdgschoss",
                 "addr:street": "Wilkerstrasse",
-                "level": ", im Ärdgschoss"
+                "name": "20",
+                "addr:housenumber": "56"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
                     7.41875410013,
                     46.93522745656
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "addr:housenumber": "50",
+                "name": "13",
+                "apero": ", mit Apero um 17:00",
+                "addr:street": "Wilkerstrasse",
+                "level": ", im 2. Stock"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    7.41963841965,
+                    46.93488277140
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "addr:housenumber": "50",
+                "name": "7",
+                "addr:street": "Wilkerstrasse",
+                "level": ", im Ärdgschoss"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    7.41949707136,
+                    46.93489916347
                 ]
             }
         },
